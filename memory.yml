@@ -1,0 +1,7 @@
+﻿- name: Configure memory
+  hosts: web1
+  tasks:
+    - name: Create pg memory config
+      ansible.builtin.template:
+        src: templates/pg-memory.conf.j2
+        dest: /tmp/pg-memory.conf

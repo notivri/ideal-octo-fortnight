@@ -1,0 +1,7 @@
+﻿- name: With facts
+  hosts: web1
+  gather_facts: true
+  tasks:
+    - name: Show message
+      ansible.builtin.debug:
+        msg: Hello
